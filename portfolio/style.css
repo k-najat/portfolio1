@@ -1,0 +1,198 @@
+/* --- GÉNÉRAL --- */
+body {
+    background-color: #121212;
+    color: white;
+    transition: all 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+#logo{
+    width: 8vh;
+    height: 8vh;
+}
+
+#typewriter {
+    font-family: monospace;
+    font-size: 24px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid black;
+    width: fit-content;
+    color: #00bbff9a;
+    font-weight: bold;
+}
+
+#profil{
+    border-radius: 50%;
+    width: 60vh;
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    object-fit: cover;
+    box-shadow: 20px 20px 50px rgb(36, 212, 243);
+    transition: transform 0.4s;
+}
+
+#profil:hover{
+    transform: scale(1.05);
+}
+
+#salut{
+    font-weight: bold;
+    font-size: 500%;
+}
+
+.color{
+    color: rgb(36, 212, 243);
+}
+
+#desc{
+    font-size: 20px;
+    margin-top: 5%;
+}
+
+#theme{
+    margin-right: 2%;
+    cursor: pointer;
+    border-radius: 80% 20%;
+}
+
+#Experiences .card-img-top{
+    border-radius: 50%;
+    width: 40% !important;
+    height: 16vh;
+    object-fit: cover; 
+    margin: auto; 
+    display: block;
+    margin-top: 5%;
+}
+
+#Experiences{
+    width: 80%;
+}
+
+input, textarea{
+    box-shadow: 1px 1px 30px rgb(36, 212, 243);
+    background-color: #5b5b5b !important;
+    border: 1px solid rgb(36, 212, 243) !important;
+    color: white !important;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+form{
+    background-color: #5b5b5b;
+    border: 2px solid rgb(205, 211, 212);
+    border-radius: 10% 10%;
+    padding: 5%;
+    transition: all 0.3s ease;
+}
+
+.card {
+    background-color: #5b5b5b !important;
+    border: 2px solid rgb(205, 211, 212);
+    color: #ffffff !important;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s, color 0.3s;
+    box-shadow: 4px 8px 20px rgba(199, 199, 199, 0.662);
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 4px 8px 20px rgba(29, 242, 246, 0.662);
+}
+
+.card-img-top {
+    height: 40vh;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+#info, #rs {
+    border: 2px solid rgb(205, 211, 212);
+    border-radius: 15px;
+    background-color: #5b5b5b;
+    color: white;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+footer {
+    height: 10vh;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+footer img{
+    display: flex;
+    justify-content: center;
+    width: 18vh;
+    height: 18vh;    
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}
+
+footer a:hover{
+    text-decoration-line: underline;
+   
+}
+
+body.light-theme {
+    background-color: white;
+    color: black;
+}
+
+body.light-theme nav,
+body.light-theme footer {
+    color: black;
+}
+
+body.light-theme .card {
+    background-color: white !important;
+    color: black !important;
+}
+body.light-theme input,
+body.light-theme textarea {
+    background-color: white !important;
+    color: black !important;
+    border: 1px solid #ccc !important;
+   box-shadow: 1px 1px 3px rgb(36, 212, 243);
+}
+
+body.light-theme form {
+    background-color: white;
+    border: 2px solid black;
+    color: black;
+}
+
+body.light-theme #info,
+body.light-theme #rs {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+
+body.light-theme .nav-link {
+    color: black !important;
+}
+
+body.light-theme #typewriter {
+    color: #0077aa;
+}
+body.light-theme footer {
+    color: black;
+}
+
+body.light-theme footer a {
+    color: black; /* liens deviennent noirs */
+}
+
+body.light-theme footer a:hover {
+    color: #0077aa; /* optionnel : couleur au hover */
+}
