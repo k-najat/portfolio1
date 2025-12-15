@@ -18,7 +18,7 @@
 
 <body class="bg-dark text-light">
   <nav class="navbar navbar-expand-lg ">
-    <img src="logo2.png" class="img-fluid" alt="Logo" id="logo">
+    <img src="../logo2.png" class="img-fluid" alt="Logo" id="logo">
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon" id="btnNav"></span>
     </button>
@@ -63,7 +63,7 @@
             compétences techniques et sens créatif pour créer des solutions numériques efficaces et innovantes.</p>
         </div>
         <div class="col-md-6">
-          <img src="profil.jpeg" alt="" class="img-fluid" id="profil">
+          <img src="../profil.jpeg" alt="" class="img-fluid" id="profil">
         </div>
       </div>
     </div>
@@ -79,7 +79,7 @@
       <div class="row">
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="html.png" class="card-img-top" alt="html">
+            <img src="../html.png" class="card-img-top" alt="html">
             <div class="card-body">
               <p class="card-text fw-bold text-center">HTML</p>
               <div class="progress" role="progressbar">
@@ -91,7 +91,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="css-3.png" class="card-img-top" alt=css">
+            <img src="../css-3.png" class="card-img-top" alt=css">
             <div class="card-body">
               <p class="card-text fw-bold text-center">CSS</p>
               <div class="progress" role="progressbar">
@@ -103,7 +103,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="js.png" class="card-img-top" alt="JavaScript">
+            <img src="../js.png" class="card-img-top" alt="JavaScript">
             <div class="card-body">
               <p class="card-text fw-bold text-center">JavaScript</p>
               <div class="progress" role="progressbar">
@@ -115,7 +115,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="php.png" class="card-img-top" alt="php">
+            <img src="../php.png" class="card-img-top" alt="php">
             <div class="card-body">
               <p class="card-text fw-bold text-center">PHP</p>
               <div class="progress" role="progressbar">
@@ -128,7 +128,7 @@
       <div class="row mt-5">
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="mysql.png" class="card-img-top" alt="mysql">
+            <img src="../mysql.png" class="card-img-top" alt="mysql">
             <div class="card-body">
               <p class="card-text fw-bold text-center">MySQL</p>
               <div class="progress" role="progressbar">
@@ -140,7 +140,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="react.png" class="card-img-top" alt=react">
+            <img src="../react.png" class="card-img-top" alt=react">
             <div class="card-body">
               <p class="card-text fw-bold text-center">REACT</p>
               <div class="progress" role="progressbar">
@@ -152,7 +152,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="python.jpeg" class="card-img-top" alt="pyton">
+            <img src="../python.jpeg" class="card-img-top" alt="pyton">
             <div class="card-body">
               <p class="card-text fw-bold text-center">PYTON</p>
               <div class="progress" role="progressbar">
@@ -164,7 +164,7 @@
 
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="adobe-audition.png" class="card-img-top" alt="adobe-audition">
+            <img src="../adobe-audition.png" class="card-img-top" alt="adobe-audition">
             <div class="card-body">
               <p class="card-text fw-bold text-center">ADOBE AUDITION</p>
               <div class="progress" role="progressbar">
@@ -177,7 +177,7 @@
       <div class="row mt-5">
         <div class="col-12 col-sm-6 col-lg-3">
           <div class="card">
-            <img src="premiere-pro.png" class="card-img-top" alt="premiere-pro">
+            <img src="../premiere-pro.png" class="card-img-top" alt="premiere-pro">
             <div class="card-body">
               <p class="card-text fw-bold text-center">ADOBE PREMIERE PRO</p>
               <div class="progress" role="progressbar">
@@ -328,7 +328,7 @@
   <footer class="fw-bold w-100">
     <div class="row">
       <div class="col-4">
-        <img src="logo2.png" alt="logo" class="">
+        <img src="../logo2.png" alt="logo" class="">
       </div>
       <div class="col-4">
       </div>
